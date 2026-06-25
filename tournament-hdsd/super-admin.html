@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cẩm nang Super Admin — Tạo và thiết lập giải đấu</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-emerald">
+<header class="topnav">
+  <a class="brand" href="index.html"><span class="dot">📘</span> Cẩm nang TournamentOS</a>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="super-admin.html" class="active">Super Admin</a>
+    <a href="btc.html">Ban tổ chức</a>
+    <a href="org-portal.html">Đơn vị</a>
+  </nav>
+</header>
+
+<section class="hero"><div class="inner">
+    <span class="tag">Vai trò 1 · Super Admin</span>
+    <h1>Cẩm nang tạo &amp; thiết lập giải đấu</h1>
+    <p>Bạn là người "khai sinh" một giải đấu trên hệ thống. Cẩm nang này dắt bạn đi từng bước một, bằng lời lẽ thật dễ hiểu — kể cả khi bạn không rành máy tính, chỉ cần làm theo là được.</p>
+  </div></section>
+  <div class="wrap">
+
+  <nav class="toc">
+    <p>Mục lục</p>
+    <ol>
+      <li><a href="#s0">Bắt đầu từ đâu</a></li>
+      <li><a href="#s1">Công việc của bạn</a></li>
+      <li><a href="#s2">Màn hình chính</a></li>
+      <li><a href="#s3">Tạo "Giải đơn"</a></li>
+      <li><a href="#s4">Tạo "Hệ giải" nhiều chặng</a></li>
+      <li><a href="#s5">Trang quản lý giải</a></li>
+      <li><a href="#s6">Câu hỏi thường gặp</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <!-- 0 -->
+    <section id="s0">
+      <h2><span class="n">0</span> Bắt đầu từ đâu?</h2>
+      <p class="lead">Vài điều nên biết trước khi bắt tay vào — đọc 1 phút thôi, sau đó mọi thứ sẽ rất nhẹ nhàng.</p>
+
+      <h3>Hãy hình dung thế này</h3>
+      <p>Bạn cứ tưởng tượng mình là người <b>lập một cuốn sổ tổ chức giải</b>. Trong cuốn sổ đó, bạn ghi: giải tên gì, môn gì, năm nào, ai là ban tổ chức. Hệ thống này chính là cuốn sổ điện tử đó — bạn điền thông tin vào các ô, bấm lưu, là xong.</p>
+
+      <h3>Vài từ ngữ sẽ gặp (giải thích thật dễ hiểu)</h3>
+      <div class="gloss">
+        <div class="g"><b>Giải đơn</b> — một giải gọn gàng, tổ chức một lần, có một ban tổ chức. Ví dụ: "Giải Pickleball mở rộng 2026".</div>
+        <div class="g"><b>Hệ giải</b> — một "chuỗi" giải gồm nhiều chặng nối nhau. Ví dụ: vòng loại Miền Bắc → vòng loại Miền Nam → vòng chung kết toàn quốc. Mỗi chặng là một phần của chuỗi.</div>
+        <div class="g"><b>Chặng</b> — một phần (một vòng/khu vực) bên trong Hệ giải. Giống như từng "tập" trong một bộ phim dài.</div>
+        <div class="g"><b>Đơn vị chủ quản</b> — cơ quan/đơn vị đứng tên tổ chức giải (ví dụ: một liên đoàn, một trường, một sở). Hệ thống cần biết "giải này thuộc về ai".</div>
+        <div class="g"><b>Đường dẫn (slug)</b> — phần địa chỉ trang web của giải, ví dụ <code>giai-cua-ban.localhost</code>. Bạn chỉ cần đặt một cái tên ngắn không dấu.</div>
+        <div class="g"><b>Ban tổ chức (BTC)</b> — những người sẽ vận hành giải hằng ngày (duyệt vận động viên, nhập kết quả…). Bạn chỉ cần mời họ vào, hệ thống tự gửi tài khoản.</div>
+      </div>
+      <div class="callout tip"><b>Đừng lo nếu nhầm</b>Hầu hết thông tin đều có thể sửa lại sau khi tạo. Cứ mạnh dạn điền, không sợ "hỏng".</div>
+    </section>
+
+    <!-- 1 -->
+    <section id="s1">
+      <h2><span class="n">1</span> Công việc của bạn gồm những gì?</h2>
+      <p class="lead">Nói ngắn gọn: bạn tạo ra giải và giao "chìa khoá vận hành" cho ban tổ chức.</p>
+      <ul class="chk">
+        <li><b>Tạo giải mới</b> — chọn kiểu giải, đặt tên, chọn môn và năm.</li>
+        <li><b>Cho biết ai đứng tên tổ chức</b> — chọn đơn vị chủ quản.</li>
+        <li><b>Mời ban tổ chức</b> — thêm người và giao việc cho từng người (ai duyệt hồ sơ, ai nhập kết quả…).</li>
+        <li><b>Khai báo nội dung thi đấu</b> — ví dụ Đơn nam, Đôi nữ, Đồng đội…</li>
+      </ul>
+      <p>Làm xong 4 việc trên là giải đã sẵn sàng. Phần vận hành hằng ngày sẽ do Ban tổ chức lo (có cẩm nang riêng cho họ).</p>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <h2><span class="n">2</span> Màn hình chính: "Danh sách giải đấu"</h2>
+      <p class="lead">Sau khi đăng nhập, bạn sẽ thấy danh sách tất cả các giải. Đây là "trang nhà" của bạn.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">trang quản trị · Super Admin</span></div>
+          <div class="body">
+            <div class="toolbar">
+              <div><div class="ttl">Danh sách giải đấu</div><div class="sub">24 giải · 17 đang diễn ra · 5 sắp diễn ra · 2 đang chuẩn bị</div></div>
+              <button class="btn">＋ Tạo giải mới</button>
+            </div>
+            <div style="display:flex;gap:8px;margin-bottom:10px;font-size:12px">
+              <span class="badge b-green">Tất cả 24</span><span class="badge b-gray">Đang chuẩn bị 2</span><span class="badge b-gray">Sắp diễn ra 5</span><span class="badge b-gray">Đang diễn ra 17</span>
+            </div>
+            <table class="t">
+              <thead><tr><th>Tên giải</th><th>Địa chỉ web</th><th>Môn</th><th>Tình trạng</th></tr></thead>
+              <tbody>
+                <tr><td>Giải Pickleball Sinh Viên Toàn Quốc 2026</td><td><code>pkl-svtq-2026</code></td><td>Pickleball</td><td><span class="badge b-green">Đang diễn ra</span></td></tr>
+                <tr><td>⌄ NUC Pickleball 2026 <span class="badge b-gray">CHUỖI · 2 CHẶNG</span></td><td>—</td><td>Pickleball</td><td><span class="badge b-amber">Sắp diễn ra</span></td></tr>
+                <tr><td style="padding-left:22px">↳ Vòng loại Miền Bắc</td><td><code>pkl-hn-2026</code></td><td>Pickleball</td><td><span class="badge b-green">Đang diễn ra</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <figcaption>Mỗi dòng là một giải. Giải dạng "chuỗi" (Hệ giải) sẽ có các chặng con thụt vào bên dưới.</figcaption>
+      </figure>
+      <div class="step"><div class="b">1</div><div class="t"><b>Các nút lọc</b> ở trên (Tất cả / Đang chuẩn bị / Sắp diễn ra / Đang diễn ra) giúp bạn xem nhanh nhóm giải mình cần — bấm vào là danh sách lọc lại ngay.</div></div>
+      <div class="step"><div class="b">2</div><div class="t"><b>Ô tìm kiếm</b>: gõ tên giải để tìm cho nhanh thay vì kéo chuột tìm thủ công.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Muốn tạo giải mới? Bấm nút xanh <b>"＋ Tạo giải mới"</b> ở góc trên bên phải. Chúng ta sẽ làm việc này ngay phần dưới.</div></div>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <h2><span class="n">3</span> Tạo một "Giải đơn" (giải gọn, một lần)</h2>
+      <p class="lead">Đây là loại giải đơn giản nhất. Cả màn hình tạo giải chỉ là một biểu mẫu — bạn điền từ trên xuống dưới là xong. Mình đi từng phần nhé.</p>
+
+      <h3>Phần 1 — Chọn loại giải</h3>
+      <p>Hệ thống hỏi bạn muốn tạo loại nào. Vì đây là giải gọn, hãy bấm chọn ô <b>"Giải đơn"</b>.</p>
+      <figure>
+        <div class="mock"><div class="body">
+          <div class="pick">
+            <div class="opt on"><b>🏆 Giải đơn</b><span>Một ban tổ chức, một địa chỉ web. Hợp với giải khu vực hoặc giải nhỏ.</span></div>
+            <div class="opt"><b>▦ Hệ giải (nhiều chặng)</b><span>Một chuỗi gồm nhiều chặng nối nhau, mỗi chặng có ban tổ chức riêng.</span></div>
+          </div>
+        </div></div>
+        <figcaption>Bấm vào ô "Giải đơn" — ô được chọn sẽ viền xanh.</figcaption>
+      </figure>
+
+      <h3>Phần 2 — Tên giải, năm, môn và địa chỉ web</h3>
+      <figure>
+        <div class="mock"><div class="body">
+          <div class="field"><label>Tên giải đấu <span class="req">*</span></label><div class="inp">Ví dụ: Giải Bóng Rổ Sinh Viên 2026</div></div>
+          <div class="grid2">
+            <div class="field"><label>Năm tổ chức <span class="req">*</span></label><div class="inp fill">2026</div></div>
+            <div class="field"><label>Môn thể thao <span class="req">*</span></label><div class="inp fill">Pickleball ⌄</div></div>
+          </div>
+          <div class="field"><label>Địa chỉ web của giải <span class="req">*</span></label><div class="inp">brstq26 &nbsp;<span class="muted">.localhost</span></div></div>
+        </div></div>
+        <figcaption>Ô có dấu sao đỏ (*) là bắt buộc. Còn lại có thể bỏ trống.</figcaption>
+      </figure>
+      <div class="callout why"><b>"Địa chỉ web của giải" là gì, có cần nghĩ nhiều không?</b>Đây là cái tên ngắn xuất hiện trên đường link công khai của giải (ví dụ <code>brstq26.localhost</code>). Bạn chỉ cần gõ vài chữ <b>không dấu</b>, viết liền hoặc nối bằng dấu gạch ngang. Thường hệ thống tự gợi ý sẵn — bạn để nguyên cũng được.</div>
+
+      <h3>Phần 3 — Chọn đơn vị đứng tên tổ chức</h3>
+      <p>Hệ thống cần biết giải này thuộc về cơ quan/đơn vị nào. Có 2 lựa chọn:</p>
+      <ul>
+        <li><b>Chọn đơn vị có sẵn</b> — nếu đơn vị đã từng được tạo trước đây, chỉ việc chọn từ danh sách.</li>
+        <li><b>Tạo mới</b> — nếu chưa có, gõ tên đơn vị mới ngay tại đây.</li>
+      </ul>
+      <figure>
+        <div class="mock"><div class="body">
+          <div class="pick">
+            <div class="opt on"><b>Chọn đơn vị có sẵn</b><span>Dùng đơn vị đã có trên hệ thống.</span></div>
+            <div class="opt"><b>Tạo mới</b><span>Tạo một đơn vị mới rồi gán cho giải này.</span></div>
+          </div>
+          <div class="field"><div class="inp fill">Cục Thể dục Thể thao &nbsp;<span class="muted">cuc-tdtt</span> ⌄</div></div>
+        </div></div>
+        <figcaption>Ví dụ chọn "Cục Thể dục Thể thao" từ danh sách có sẵn.</figcaption>
+      </figure>
+
+      <h3>Phần 4 — Mời Ban tổ chức và giao việc</h3>
+      <p>Đây là bước quan trọng: bạn chọn những người sẽ vận hành giải, và giao cho mỗi người một <b>vai trò</b> (một đầu việc). Nếu bạn đã chọn đơn vị có sẵn ở trên, hệ thống sẽ gợi ý <b>những người vốn đã thuộc đơn vị đó</b> — bạn chỉ việc tích chọn. Nếu là người mới, gõ email để mời.</p>
+      <figure>
+        <div class="mock"><div class="body">
+          <div class="panelcard">
+            <div class="h"><span>👥 Danh sách Ban tổ chức <span class="badge b-gray">2</span></span><span><span class="btn o sm">🔍 Chọn người có sẵn</span> <span class="btn o sm">＋ Mời người mới</span></span></div>
+            <div class="c">
+              <div class="rowitem"><div class="av">GĐ</div><div style="flex:1"><b style="font-size:12.5px">Giám đốc Cục TDTT</b> <span class="badge b-green">Có sẵn</span><br><span class="muted" style="font-size:11px">director@cuc-tdtt.test</span></div><div class="inp" style="font-size:11.5px">Trưởng giải ⌄</div></div>
+              <div class="rowitem"><div class="av" style="background:#f3f4f6;color:#9ca3af">＋</div><div style="flex:1;display:flex;gap:8px"><span class="inp" style="flex:1">email người mới…</span><span class="inp" style="flex:1">Họ tên (nếu có)</span></div><div class="inp" style="font-size:11.5px">QL Đăng ký ⌄</div></div>
+            </div>
+          </div>
+        </div></div>
+        <figcaption>Mỗi người một dòng, mỗi dòng chọn một vai trò ở cột bên phải.</figcaption>
+      </figure>
+      <p><b>Các vai trò bạn có thể giao</b> (giải thích nôm na):</p>
+      <ul>
+        <li><span class="badge b-gray">Trưởng giải</span> — người phụ trách chung, quyền cao nhất trong giải.</li>
+        <li><span class="badge b-gray">QL Đăng ký</span> — lo việc duyệt hồ sơ vận động viên.</li>
+        <li><span class="badge b-gray">QL Thi đấu</span> — lo chia bảng, lịch thi đấu, kết quả.</li>
+        <li><span class="badge b-gray">QL Khiếu nại</span> — xử lý phản ánh, khiếu nại.</li>
+        <li><span class="badge b-gray">QL Thông báo</span> — đăng thông báo cho các đơn vị.</li>
+        <li><span class="badge b-gray">Trọng tài</span> — nhập kết quả trận mình điều khiển.</li>
+      </ul>
+      <div class="callout tip"><b>Không chắc giao vai trò nào?</b>Cứ chọn "Trưởng giải" cho người phụ trách chính, rồi thêm người khác sau cũng được. Mỗi người mời mới sẽ <b>nhận email</b> chứa tài khoản và mật khẩu để đăng nhập.</div>
+
+      <h3>Phần 5 — Thông tin chi tiết &amp; bấm tạo</h3>
+      <p>Cuối biểu mẫu là phần thông tin thêm. Không bắt buộc tất cả, nhưng nên điền cho đầy đủ:</p>
+      <ul>
+        <li><b>Thời gian thi đấu</b> — ngày bắt đầu và kết thúc giải.</li>
+        <li><b>Cổng đăng ký</b> — ngày mở và ngày đóng nhận đăng ký. <i>Lưu ý: ngày đóng phải trước hoặc bằng ngày khai mạc.</i></li>
+        <li><b>Địa điểm</b> — nơi tổ chức chính.</li>
+        <li><b>Logo &amp; ảnh bìa</b> — hình ảnh hiển thị trên trang công khai của giải.</li>
+      </ul>
+      <div class="step"><div class="b">✓</div><div class="t">Khi đã điền đủ các ô bắt buộc (có dấu *), nút <b>"Tạo giải"</b> ở thanh dưới cùng sẽ sáng lên. Bấm vào đó. Hệ thống tự tạo địa chỉ web và gửi email tài khoản cho Ban tổ chức. <b>Vậy là xong một giải!</b></div></div>
+      <div class="callout warn"><b>Nếu nút "Tạo giải" vẫn mờ (bấm không được)?</b>Nghĩa là còn ô bắt buộc chưa điền. Kéo lên kiểm tra các ô có dấu sao đỏ (*) — thường là thiếu ngày bắt đầu/kết thúc hoặc chưa chọn đơn vị/ban tổ chức.</div>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <h2><span class="n">4</span> Tạo "Hệ giải" nhiều chặng</h2>
+      <p class="lead">Dùng khi giải của bạn có nhiều vòng/khu vực nối nhau — ví dụ vòng loại các miền rồi đến chung kết. Cách làm giống Giải đơn, chỉ thêm vài bước.</p>
+
+      <h3>Bước 1 — Tạo "giải mẹ" (Hệ giải)</h3>
+      <p>Ở màn hình tạo giải, lần này chọn ô <b>"Hệ giải"</b>. Khác với Giải đơn, bạn sẽ thấy thêm một khu vực <b>"Nội dung của Hệ giải"</b> — đây là nơi bạn khai báo các nội dung thi đấu <b>một lần duy nhất</b> để dùng chung cho mọi chặng.</p>
+      <figure>
+        <div class="mock"><div class="body">
+          <div class="panelcard">
+            <div class="h"><span>▤ Nội dung của Hệ giải</span></div>
+            <div class="c">
+              <p class="muted" style="font-size:12px;margin-top:0">Khai báo 1 lần ở đây; sau này mỗi chặng chỉ việc chọn lại trong danh sách này.</p>
+              <span class="badge b-blue">Đơn Nam</span> <span class="badge b-blue">Đơn Nữ</span> <span class="badge b-blue">Đôi Nam</span> <span class="badge b-blue">Đôi Hỗn Hợp</span> <span class="badge b-gray">＋ Thêm nội dung</span>
+            </div>
+          </div>
+        </div></div>
+        <figcaption>Danh mục nội dung dùng chung — khai báo một lần cho cả chuỗi giải.</figcaption>
+      </figure>
+
+      <h3>Bước 2 — Thêm từng chặng vào Hệ giải</h3>
+      <div class="step"><div class="b">1</div><div class="t">Mở "giải mẹ" vừa tạo, bấm <b>"Thêm chặng"</b>.</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Chặng sẽ <b>tự lấy môn và năm</b> giống giải mẹ (bạn không cần điền lại). Đơn vị tổ chức cũng kế thừa theo.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Bạn chỉ cần đặt <b>địa chỉ web riêng</b> cho chặng, <b>mời ban tổ chức riêng</b> (nếu khác), rồi <b>tích chọn những nội dung</b> mà chặng này tổ chức (lấy từ danh mục đã khai ở Bước 1).</div></div>
+      <div class="callout why"><b>Vì sao phải khai nội dung ở giải mẹ trước?</b>Để các chặng dùng chung một danh sách thống nhất. Nhờ vậy, kết quả từ chặng vòng loại có thể tự nối sang chặng chung kết — bạn không phải khai trùng lặp nhiều lần.</div>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+      <h2><span class="n">5</span> Trang quản lý từng giải</h2>
+      <p class="lead">Bấm vào tên một giải bất kỳ để mở trang quản lý của nó. Đây là nơi bạn xem lại và tinh chỉnh trước khi giao cho Ban tổ chức.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">trang quản lý giải</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">NUC Pickleball 2026 – Vòng loại Miền Bắc <span class="badge b-green">Đang diễn ra</span></div><div class="sub">pkl-hn-2026 · Pickleball · Năm 2026</div></div><div><span class="btn o sm">⇱ Vào trang Ban tổ chức</span> <span class="btn o sm">✎ Sửa thông tin</span></div></div>
+            <div class="panelcard"><div class="h">Tổng quan</div><div class="c">
+              <div class="fg-grid">
+                <div><div class="k">Bắt đầu</div><div class="v">14/05/2026</div></div>
+                <div><div class="k">Kết thúc</div><div class="v">16/05/2026</div></div>
+                <div><div class="k">Số vòng</div><div class="v">1</div></div>
+                <div><div class="k">Số nội dung</div><div class="v">1</div></div>
+              </div>
+            </div></div>
+            <div class="panelcard"><div class="h"><span>Nội dung thi đấu</span><span class="btn sm">＋ Thêm nội dung</span></div><div class="c">
+              <table class="t"><thead><tr><th>Nội dung</th><th>Các vòng</th></tr></thead><tbody>
+                <tr><td><b>Đôi Hỗn Hợp</b><br><span class="muted" style="font-size:11px">đôi nam nữ · 1 vòng</span></td><td>Vòng loại trực tiếp <span class="badge b-amber">Chưa cấu hình</span></td></tr>
+              </tbody></table>
+            </div></div>
+            <div class="panelcard"><div class="h">Ban tổ chức</div><div class="c">
+              <div class="rowitem"><div class="av">GĐ</div><div style="flex:1"><b style="font-size:12.5px">Giám đốc BTC</b> · <span class="muted" style="font-size:11px">director@...</span><br><span class="muted" style="font-size:11px">Trưởng giải · Đã kích hoạt</span></div><span class="badge b-green">Hoạt động</span></div>
+              <div class="rowitem"><div class="av">QL</div><div style="flex:1"><b style="font-size:12.5px">Cán bộ đăng ký</b> · <span class="muted" style="font-size:11px">ops@...</span><br><span class="muted" style="font-size:11px">QL Đăng ký · Đã kích hoạt</span></div><span class="badge b-green">Hoạt động</span></div>
+            </div></div>
+          </div>
+        </div>
+        <figcaption>Trang quản lý giải: tổng quan, danh sách nội dung, và danh sách Ban tổ chức.</figcaption>
+      </figure>
+      <p>Trên trang này bạn có thể:</p>
+      <ul>
+        <li><b>Sửa thông tin</b> giải (ngày tháng, địa điểm, logo…) bất cứ lúc nào.</li>
+        <li><b>Thêm/cấu hình nội dung thi đấu</b> và các vòng cho mỗi nội dung.</li>
+        <li><b>Chọn hồ sơ vận động viên cần khai</b> — quyết định những thông tin nào vận động viên phải điền (Mã sinh viên, Lớp, Số điện thoại…).</li>
+        <li><b>Thêm/bớt Ban tổ chức</b>, gửi lại lời mời, hoặc đặt lại mật khẩu cho họ.</li>
+      </ul>
+      <div class="callout tip"><b>Giao việc cho Ban tổ chức</b>Khi đã thiết lập xong, bấm <b>"Vào trang Ban tổ chức"</b> để xem chính cái mà BTC sẽ dùng hằng ngày. Phần vận hành đó có cẩm nang riêng (Vai trò 2 — Ban tổ chức).</div>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <h2><span class="n">6</span> Câu hỏi thường gặp</h2>
+      <div class="faq">
+        <p class="q">Tôi điền sai thông tin rồi, sửa được không?</p>
+        <p class="a">Được. Vào trang quản lý giải, bấm "Sửa thông tin". Gần như mọi thứ đều sửa lại được sau khi tạo.</p>
+
+        <p class="q">"Giải đơn" và "Hệ giải" khác nhau chỗ nào? Tôi nên chọn cái nào?</p>
+        <p class="a">Nếu giải của bạn diễn ra một lần, một nơi — chọn <b>Giải đơn</b>. Nếu có nhiều vòng/khu vực nối nhau (vòng loại các miền rồi chung kết) — chọn <b>Hệ giải</b>.</p>
+
+        <p class="q">Tôi chưa biết ai sẽ làm Ban tổ chức, có tạo giải trước được không?</p>
+        <p class="a">Với Hệ giải, bạn có thể để trống và thêm sau. Với Giải đơn, cần ít nhất một người. Nếu chưa rõ, cứ thêm chính bạn rồi đổi sau.</p>
+
+        <p class="q">Mời người mới thì họ đăng nhập kiểu gì?</p>
+        <p class="a">Sau khi bạn tạo giải, hệ thống tự gửi email cho họ kèm tài khoản và mật khẩu lần đầu. Họ chỉ cần mở email và đăng nhập.</p>
+
+        <p class="q">"Đơn vị chủ quản" và "Đơn vị tổ chức" có phải điền hai lần không?</p>
+        <p class="a">Không. Bạn chỉ chọn <b>đơn vị chủ quản</b> một lần; phần "đơn vị tổ chức" hiển thị công khai sẽ tự lấy theo tên đó.</p>
+
+        <p class="q">Nút "Tạo giải" bị mờ, không bấm được?</p>
+        <p class="a">Còn ô bắt buộc chưa điền. Kéo lên tìm các ô có dấu sao đỏ (*) và điền cho đủ — nút sẽ tự sáng lên.</p>
+      </div>
+    </section>
+  </main>
+  </div>
+  <div class="footer">TournamentOS · Cẩm nang Super Admin — Tạo &amp; thiết lập giải đấu · Tài liệu nội bộ</div>
+</body>
+</html>

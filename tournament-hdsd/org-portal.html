@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cẩm nang Đơn vị — Đăng ký vận động viên &amp; nội dung thi đấu</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-blue">
+<header class="topnav">
+  <a class="brand" href="index.html"><span class="dot">📘</span> Cẩm nang TournamentOS</a>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="super-admin.html">Super Admin</a>
+    <a href="btc.html">Ban tổ chức</a>
+    <a href="org-portal.html" class="active">Đơn vị</a>
+  </nav>
+</header>
+
+<section class="hero"><div class="inner">
+    <span class="tag">Vai trò 3 · Đơn vị tham gia (Org Portal)</span>
+    <h1>Cẩm nang đăng ký vận động viên &amp; nội dung</h1>
+    <p>Bạn là người đại diện cho đơn vị mình (trường, câu lạc bộ, đoàn…) để đăng ký vận động viên dự giải. Cẩm nang này hướng dẫn thật chậm, thật rõ — không cần biết máy tính, chỉ cần đọc và làm theo.</p>
+  </div></section>
+  <div class="wrap">
+
+  <nav class="toc">
+    <p>Mục lục</p>
+    <ol>
+      <li><a href="#s0">Làm quen trước</a></li>
+      <li><a href="#s1">Bạn cần làm gì</a></li>
+      <li><a href="#s2">Màn hình danh sách VĐV</a></li>
+      <li><a href="#s3">Thêm vận động viên</a></li>
+      <li><a href="#s4">Theo dõi duyệt hồ sơ</a></li>
+      <li><a href="#s5">Đăng ký nội dung thi đấu</a></li>
+      <li><a href="#s6">Câu hỏi thường gặp</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <!-- 0 -->
+    <section id="s0">
+      <h2><span class="n">0</span> Làm quen trước khi bắt đầu</h2>
+      <p class="lead">Trang dành riêng cho đơn vị của bạn gọi là <b>"Cổng đơn vị"</b>. Đây là nơi bạn tự khai và quản lý danh sách vận động viên của mình.</p>
+
+      <h3>Đăng nhập thế nào?</h3>
+      <p>Ban tổ chức gửi cho bạn một email kèm <b>tài khoản và mật khẩu</b>. Bạn mở email, đăng nhập, rồi chọn đúng <b>giải</b> mà đơn vị mình tham gia. Mỗi giải là một danh sách riêng.</p>
+
+      <h3>Vài từ ngữ sẽ gặp (giải thích nôm na)</h3>
+      <div class="gloss">
+        <div class="g"><b>Hồ sơ vận động viên</b> — bản khai thông tin của một người: họ tên, ngày sinh, căn cước, giấy tờ… để Ban tổ chức xét cho thi đấu.</div>
+        <div class="g"><b>Duyệt</b> — Ban tổ chức xem hồ sơ rồi đồng ý (hoặc yêu cầu sửa). Vận động viên được "Đã duyệt" mới chắc suất thi đấu.</div>
+        <div class="g"><b>Nội dung thi đấu</b> — hạng mục mà vận động viên tham gia, ví dụ "Đơn nam", "Đôi nữ", hoặc "Đội bóng rổ nam".</div>
+        <div class="g"><b>Nhập từ file</b> — thay vì gõ tay từng người, bạn điền danh sách vào một file Excel mẫu rồi tải lên một lần cho nhanh.</div>
+        <div class="g"><b>Hạn đăng ký</b> — mốc thời gian cuối cùng để khai/sửa hồ sơ. Quá hạn sẽ không sửa được nữa.</div>
+      </div>
+      <div class="callout tip"><b>Dùng được trên điện thoại</b>Cổng đơn vị hiển thị tốt cả trên điện thoại. Bạn có thể khai vận động viên ngay trên máy của mình, không nhất thiết phải dùng máy tính.</div>
+    </section>
+
+    <!-- 1 -->
+    <section id="s1">
+      <h2><span class="n">1</span> Bạn cần làm gì? (toàn cảnh)</h2>
+      <p class="lead">Chỉ có hai việc chính, làm theo thứ tự là xong.</p>
+      <div class="flow">
+        <span class="n">① Khai hồ sơ vận động viên</span><span class="ar">→</span>
+        <span class="n">② Chờ Ban tổ chức duyệt</span><span class="ar">→</span>
+        <span class="n">③ Đăng ký vận động viên vào nội dung</span>
+      </div>
+      <ul class="chk">
+        <li><b>Khai hồ sơ</b> — thêm từng vận động viên (hoặc nhập cả danh sách từ file Excel), đính kèm giấy tờ.</li>
+        <li><b>Theo dõi duyệt</b> — xem Ban tổ chức đã đồng ý chưa; nếu bị trả lại thì sửa và gửi lại.</li>
+        <li><b>Đăng ký nội dung</b> — ghi danh vận động viên (đã được duyệt) vào các hạng mục thi đấu.</li>
+      </ul>
+      <figure>
+        <div class="mock"><div class="app">
+          <div class="side">
+            <div class="logo"><b></b> Cổng đơn vị</div>
+            <a class="on">▦ Trang chính</a>
+            <a>Vận động viên</a>
+            <a>Đăng ký nội dung</a>
+            <a>Thông báo</a>
+            <a>Nhân sự</a>
+            <a>Tài khoản</a>
+          </div>
+          <div class="main">
+            <div class="ttl">Xin chào, Đại học Bách Khoa</div>
+            <p class="muted" style="font-size:12px">Menu bên trái là "bản đồ" của bạn. Hai mục quan trọng nhất: <b>Vận động viên</b> (khai hồ sơ) và <b>Đăng ký nội dung</b>.</p>
+          </div>
+        </div></div>
+        <figcaption>Cổng đơn vị — giao diện màu xanh dương, gọn gàng.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <h2><span class="n">2</span> Màn hình danh sách vận động viên</h2>
+      <p class="lead">Bấm vào mục <b>"Vận động viên"</b> ở menu trái. Đây là nơi bạn quản lý toàn bộ người của đơn vị mình.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Cổng đơn vị · Vận động viên</span></div>
+          <div class="body">
+            <div class="banner b" style="margin-bottom:12px">⏰ <span>Còn <b>6 ngày</b> đến hạn đăng ký (đóng ngày 30/06/2026). Hãy hoàn tất hồ sơ trước hạn nhé.</span></div>
+            <div class="toolbar"><div><div class="ttl">Danh sách vận động viên</div><div class="sub">Môn Pickleball · 18/40 người</div></div><div><span class="btn o sm">▤ Nhập từ file</span> <span class="btn sm">＋ Thêm người</span></div></div>
+            <div class="field"><div class="inp">🔍 Tìm theo họ tên, mã sinh viên, căn cước…</div></div>
+            <div style="margin:8px 0">
+              <span class="chip on">Tất cả 18</span><span class="chip">Chưa gửi 5</span><span class="chip">Cần sửa 2</span><span class="chip">Chờ duyệt 6</span><span class="chip">Đã duyệt 4</span><span class="chip">Thiếu giấy tờ 7</span>
+            </div>
+            <table class="t"><thead><tr><th>Vận động viên</th><th>Giới tính</th><th>Mức hoàn thiện</th><th>Tình trạng</th></tr></thead><tbody>
+              <tr><td><b>Nguyễn Văn An</b></td><td>Nam</td><td>100%</td><td><span class="badge b-green">Đã duyệt</span></td></tr>
+              <tr><td><b>Trần Thị Bình</b></td><td>Nữ</td><td>80%</td><td><span class="badge b-blue">Chờ duyệt</span></td></tr>
+              <tr><td><b>Lê Văn Cường</b></td><td>Nam</td><td>40%</td><td><span class="badge b-amber">Cần sửa</span></td></tr>
+              <tr><td><b>Phạm Văn Dũng</b></td><td>Nam</td><td>20%</td><td><span class="badge b-gray">Chưa gửi</span></td></tr>
+            </tbody></table>
+          </div>
+        </div>
+        <figcaption>Trên cùng là lời nhắc hạn đăng ký. Các "thẻ lọc" giúp bạn biết ai cần xử lý.</figcaption>
+      </figure>
+      <p><b>Ý nghĩa các tình trạng</b>:</p>
+      <ul>
+        <li><span class="badge b-gray">Chưa gửi</span> — bạn đang khai dở, chưa gửi cho Ban tổ chức.</li>
+        <li><span class="badge b-blue">Chờ duyệt</span> — đã gửi, đang đợi Ban tổ chức xem.</li>
+        <li><span class="badge b-amber">Cần sửa</span> — Ban tổ chức yêu cầu bổ sung/sửa. Hãy mở ra xem ghi chú và sửa.</li>
+        <li><span class="badge b-green">Đã duyệt</span> — xong! Người này đủ điều kiện đăng ký thi đấu.</li>
+      </ul>
+      <div class="callout why"><b>"Mức hoàn thiện %" là gì?</b>Là phần trăm thông tin/giấy tờ đã điền đủ. Càng gần 100% thì hồ sơ càng đầy đủ, Ban tổ chức duyệt càng nhanh.</div>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <h2><span class="n">3</span> Thêm vận động viên</h2>
+      <p class="lead">Có hai cách: gõ tay từng người (hợp khi ít người), hoặc nhập cả danh sách từ file Excel (hợp khi đông).</p>
+
+      <h3>Cách 1 — Gõ tay từng người</h3>
+      <p>Bấm <b>"＋ Thêm người"</b>. Một biểu mẫu hiện ra, chia làm 3 phần cho dễ điền:</p>
+      <figure>
+        <div class="mock"><div class="body">
+          <div class="panelcard"><div class="h">1. Thông tin cá nhân</div><div class="c">
+            <div class="field"><label>Họ và tên <span class="req">*</span></label><div class="inp">Nguyễn Văn A</div></div>
+            <div class="grid3">
+              <div class="field"><label>Căn cước công dân <span class="req">*</span></label><div class="inp">001204012345</div></div>
+              <div class="field"><label>Ngày sinh <span class="req">*</span></label><div class="inp">chọn ngày</div></div>
+              <div class="field"><label>Giới tính <span class="req">*</span></label><div class="inp">chọn ▾</div></div>
+            </div>
+          </div></div>
+          <div class="panelcard"><div class="h">2. Thông tin sinh viên</div><div class="c"><div class="grid3">
+            <div class="field"><label>Mã sinh viên</label><div class="inp">20210001</div></div>
+            <div class="field"><label>Khoá</label><div class="inp">chọn ▾</div></div>
+            <div class="field"><label>Khoa</label><div class="inp">VD: Công nghệ thông tin</div></div>
+          </div></div></div>
+          <div class="panelcard"><div class="h">3. Liên hệ &amp; ghi chú</div><div class="c"><div class="grid2">
+            <div class="field"><label>Số điện thoại</label><div class="inp">0912 345 678</div></div>
+            <div class="field"><label>Email</label><div class="inp">email@example.com</div></div>
+          </div></div></div>
+        </div></div>
+        <figcaption>Biểu mẫu thêm người. Ô có dấu sao đỏ (*) là bắt buộc; còn lại điền được thì tốt, không bắt buộc.</figcaption>
+      </figure>
+      <div class="callout info"><b>Vì sao có người thấy ô này, có người không?</b>Mỗi giải yêu cầu thông tin khác nhau. Ban tổ chức bật/tắt một số ô (như Dân tộc, Lớp, Số áo…) tuỳ giải. Bạn chỉ cần điền những ô đang hiện, đặc biệt là ô có dấu *.</div>
+      <p>Điền xong, bấm lưu. Sau đó nhớ bấm <b>gửi</b> hồ sơ để Ban tổ chức bắt đầu duyệt (hồ sơ chưa gửi vẫn ở trạng thái "Chưa gửi").</p>
+
+      <h3>Cách 2 — Nhập cả danh sách từ file</h3>
+      <div class="step"><div class="b">1</div><div class="t">Bấm <b>"Nhập từ file"</b>, tải về <b>file Excel mẫu</b>. Mở file, điền mỗi người một dòng theo đúng các cột.</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Tải file đã điền lên. Hệ thống <b>tự kiểm tra</b> và báo nếu dòng nào sai (ví dụ căn cước sai định dạng, hoặc trùng với người đã có).</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Xác nhận. Hệ thống cho biết <b>đã lưu bao nhiêu người</b> và bao nhiêu dòng bị bỏ qua (kèm lý do) để bạn sửa lại.</div></div>
+      <div class="callout warn"><b>Lưu ý số lượng</b>Mỗi môn có giới hạn số người (ví dụ 40). Khi đã đủ, nút "Thêm người" sẽ tạm khoá và báo "Đã đủ". Nếu cần thêm, hãy liên hệ Ban tổ chức.</div>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <h2><span class="n">4</span> Theo dõi duyệt hồ sơ &amp; sửa khi bị trả lại</h2>
+      <p class="lead">Sau khi gửi, Ban tổ chức sẽ duyệt từng hồ sơ. Bạn theo dõi qua cột "Tình trạng".</p>
+      <div class="step"><div class="b">1</div><div class="t">Thỉnh thoảng quay lại danh sách, bấm thẻ lọc <b>"Cần sửa"</b> để xem có hồ sơ nào bị Ban tổ chức trả lại không.</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Mở hồ sơ bị trả lại → đọc <b>ghi chú của Ban tổ chức</b> (chỗ cần sửa thường được đánh dấu) → sửa lại cho đúng → <b>gửi lại</b>.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Khi tình trạng chuyển thành <span class="badge b-green">Đã duyệt</span>, người đó đã sẵn sàng để bạn đăng ký vào nội dung thi đấu.</div></div>
+      <div class="callout tip"><b>Có người rút lui giữa chừng?</b>Bạn có thể <b>huỷ</b> người đó và <b>thay bằng người khác</b> — trong khoảng thời gian Ban tổ chức cho phép (ví dụ trước vòng chung kết). Nếu hết hạn, hãy báo Ban tổ chức.</div>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+      <h2><span class="n">5</span> Đăng ký vận động viên vào nội dung thi đấu</h2>
+      <p class="lead">Bấm mục <b>"Đăng ký nội dung"</b> ở menu trái. Đây là bước ghi danh người của bạn vào các hạng mục cụ thể.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Cổng đơn vị · Đăng ký nội dung</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">Đăng ký nội dung thi đấu</div><div class="sub">Giải Demo 2026 · đã đăng ký 2 / 5 nội dung</div></div></div>
+            <div class="banner b" style="margin-bottom:12px">ℹ️ <span>Khi Ban tổ chức "khoá danh sách", bạn chỉ xem được. Đơn/Đôi: mỗi người tối đa 2 nội dung. Đội: mỗi loại (Nam/Nữ) một đội.</span></div>
+            <div class="sub" style="font-weight:700;text-transform:uppercase;margin-bottom:6px">👤 Đăng ký Đơn / Đôi</div>
+            <div class="tabbar"><span class="on">Đơn Nam <span class="badge b-gray">3</span></span><span>Đơn Nữ</span><span>Đôi Nam</span><span>Đôi Hỗn Hợp</span></div>
+            <div class="panelcard"><div class="h"><span>🏆 Đơn Nam <span class="badge b-green">Đã có đăng ký</span></span><span class="btn sm">＋ Thêm người</span></div><div class="c">
+              <table class="t"><thead><tr><th>#</th><th>Vận động viên</th><th>Ban tổ chức đã duyệt?</th><th>Trạng thái suất</th><th></th></tr></thead><tbody>
+                <tr><td>1</td><td>Nguyễn Văn An</td><td><span class="badge b-green">Đã duyệt</span></td><td><span class="badge b-amber">Chờ duyệt suất</span></td><td class="muted">✕ Huỷ</td></tr>
+                <tr><td>2</td><td>Lê Văn Cường</td><td><span class="badge b-amber">Chưa duyệt</span></td><td><span class="badge b-amber">Chờ duyệt suất</span></td><td class="muted">✕ Huỷ</td></tr>
+              </tbody></table>
+            </div></div>
+          </div>
+        </div>
+        <figcaption>Mỗi "thẻ" trên cùng là một nội dung. Bảng bên dưới liệt kê những người bạn đã ghi danh vào nội dung đó.</figcaption>
+      </figure>
+
+      <h3>Nếu là Đơn / Đôi (Pickleball, Cầu lông)</h3>
+      <div class="step"><div class="b">1</div><div class="t">Chọn thẻ nội dung (ví dụ <b>"Đơn Nam"</b>), bấm <b>"＋ Thêm người"</b> (với Đơn) hoặc <b>"＋ Thêm cặp"</b> (với Đôi).</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Chọn vận động viên từ danh sách của bạn. Với Đôi, chọn 2 người ghép thành một cặp.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Xác nhận. Dòng đăng ký hiện ra với trạng thái <b>"Chờ duyệt suất"</b>. Bạn vẫn có thể <b>Huỷ</b> trước khi Ban tổ chức khoá danh sách.</div></div>
+
+      <h3>Nếu là Đội (Bóng rổ, Bóng đá, Bóng chuyền)</h3>
+      <div class="step"><div class="b">1</div><div class="t">Chọn thẻ <b>"Đội Nam"</b> hoặc <b>"Đội Nữ"</b>, bấm <b>"Đăng ký đội"</b>.</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Chọn danh sách cầu thủ trong đội (đội hình) rồi xác nhận. Mỗi loại chỉ đăng ký một đội.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Hệ thống sẽ <b>nhắc</b> nếu trong đội còn người chưa được Ban tổ chức duyệt — hãy hoàn tất hồ sơ cho họ trước khi danh sách bị khoá.</div></div>
+      <div class="callout why"><b>Hai cột "đã duyệt" có gì khác nhau?</b><b>"Ban tổ chức đã duyệt?"</b> nói về <b>hồ sơ con người</b> (đủ tư cách chưa). <b>"Trạng thái suất"</b> nói về <b>chỗ thi đấu ở nội dung này</b> (Ban tổ chức đã nhận suất chưa). Cả hai đều xanh thì mới chắc chắn.</div>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <h2><span class="n">6</span> Câu hỏi thường gặp</h2>
+      <div class="faq">
+        <p class="q">Tôi đã thêm vận động viên nhưng Ban tổ chức nói chưa thấy?</p>
+        <p class="a">Có thể bạn mới "lưu" mà <b>chưa "gửi"</b>. Hồ sơ ở trạng thái "Chưa gửi" thì Ban tổ chức chưa nhận được. Mở hồ sơ và bấm gửi.</p>
+
+        <p class="q">Hồ sơ của tôi bị "Cần sửa", tôi phải làm gì?</p>
+        <p class="a">Mở hồ sơ đó ra, đọc ghi chú của Ban tổ chức để biết thiếu/sai chỗ nào, sửa lại rồi gửi lại. Rất nhanh thôi.</p>
+
+        <p class="q">Một vận động viên đăng ký được mấy nội dung?</p>
+        <p class="a">Với Đơn/Đôi: tối đa <b>2 nội dung</b> mỗi người. Với Đội: mỗi loại Nam/Nữ <b>một đội</b>.</p>
+
+        <p class="q">Tôi lỡ đăng ký nhầm, huỷ được không?</p>
+        <p class="a">Được, bấm "Huỷ" ở dòng đăng ký — miễn là Ban tổ chức <b>chưa khoá danh sách</b>. Sau khi khoá thì chỉ xem được.</p>
+
+        <p class="q">Quá hạn đăng ký rồi mới phát hiện thiếu người thì sao?</p>
+        <p class="a">Sau hạn, bạn không tự thêm/sửa được nữa. Hãy liên hệ trực tiếp Ban tổ chức để được hỗ trợ.</p>
+
+        <p class="q">Tôi có nhiều người, gõ tay lâu quá?</p>
+        <p class="a">Dùng <b>"Nhập từ file"</b>: tải file Excel mẫu, điền danh sách, tải lên một lần. Nhớ điền đúng định dạng căn cước và ngày sinh để không bị bỏ dòng.</p>
+      </div>
+    </section>
+  </main>
+  </div>
+  <div class="footer">TournamentOS · Cẩm nang Đơn vị — Đăng ký vận động viên &amp; nội dung · Tài liệu nội bộ</div>
+</body>
+</html>

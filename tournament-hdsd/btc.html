@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cẩm nang Ban tổ chức — Vận hành giải đấu</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-emerald">
+<header class="topnav">
+  <a class="brand" href="index.html"><span class="dot">📘</span> Cẩm nang TournamentOS</a>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="super-admin.html">Super Admin</a>
+    <a href="btc.html" class="active">Ban tổ chức</a>
+    <a href="org-portal.html">Đơn vị</a>
+  </nav>
+</header>
+
+<section class="hero"><div class="inner">
+    <span class="tag">Vai trò 2 · Ban tổ chức (BTC)</span>
+    <h1>Cẩm nang vận hành giải đấu</h1>
+    <p>Bạn là người "chạy giải" hằng ngày: duyệt hồ sơ vận động viên, chia bảng, sắp lịch, nhập kết quả. Cẩm nang này viết thật chi tiết và dễ hiểu — cứ làm theo từng bước, không cần biết kỹ thuật.</p>
+  </div></section>
+  <div class="wrap">
+
+  <nav class="toc">
+    <p>Mục lục</p>
+    <ol>
+      <li><a href="#s0">Làm quen trước</a></li>
+      <li><a href="#s1">Bạn làm những gì</a></li>
+      <li><a href="#s2">Duyệt vận động viên</a></li>
+      <li><a href="#s3">Chia bảng &amp; lịch vòng tròn</a></li>
+      <li><a href="#s4">Nhánh đấu loại trực tiếp</a></li>
+      <li><a href="#s5">Nhập kết quả &amp; lịch</a></li>
+      <li><a href="#s6">Quản lý trận đấu</a></li>
+      <li><a href="#s7">Câu hỏi thường gặp</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <!-- 0 -->
+    <section id="s0">
+      <h2><span class="n">0</span> Làm quen trước khi bắt đầu</h2>
+      <p class="lead">Giải đã được Super Admin tạo sẵn và giao cho bạn. Việc của bạn là vận hành nó. Đọc nhanh phần này để khỏi bỡ ngỡ.</p>
+
+      <h3>Vào hệ thống thế nào?</h3>
+      <p>Bạn nhận được email chứa <b>tài khoản và mật khẩu</b>. Đăng nhập xong, lần đầu hệ thống hỏi bạn <b>chọn môn → chọn giải</b> bạn phụ trách. Sau khi chọn, bạn vào đúng "không gian làm việc" của giải đó.</p>
+
+      <h3>Vài từ ngữ sẽ gặp (nói cho dễ hiểu)</h3>
+      <div class="gloss">
+        <div class="g"><b>Duyệt hồ sơ</b> — xem hồ sơ vận động viên do các đơn vị gửi lên, rồi quyết định <b>đồng ý</b> cho thi đấu hay <b>yêu cầu sửa / từ chối</b>.</div>
+        <div class="g"><b>Vòng tròn (chia bảng)</b> — trong một bảng, ai cũng đấu với tất cả những người còn lại. Ai thắng nhiều thì xếp trên. Giống đá bóng vòng bảng World Cup.</div>
+        <div class="g"><b>Loại trực tiếp (nhánh đấu)</b> — đấu kiểu "thua là về": thắng đi tiếp, thua dừng cuộc chơi. Tứ kết → Bán kết → Chung kết.</div>
+        <div class="g"><b>Hạt giống</b> — xếp những người mạnh ở các nhánh khác nhau để họ không gặp nhau quá sớm.</div>
+        <div class="g"><b>Đăng tải (Publish)</b> — bấm nút này để <b>công bố</b> những gì bạn vừa nhập ra trang công khai cho mọi người xem. Nếu chưa bấm, người ngoài chưa thấy thay đổi.</div>
+        <div class="g"><b>Nội dung</b> — một hạng mục thi đấu, ví dụ "Đơn nam", "Đôi nữ". Mỗi nội dung được vận hành riêng.</div>
+      </div>
+      <div class="callout warn"><b>Ghi nhớ một câu quan trọng</b>Mỗi khi bạn sửa gì đó (chia bảng, nhập điểm…), nhớ bấm <b>"Đăng tải"</b> để công bố. Nếu thấy dòng chữ <i>"Có thay đổi chưa đăng tải"</i>, nghĩa là việc bạn làm <b>chưa</b> hiện ra ngoài.</div>
+    </section>
+
+    <!-- 1 -->
+    <section id="s1">
+      <h2><span class="n">1</span> Bạn sẽ làm những gì?</h2>
+      <p class="lead">Hai nhóm việc, theo đúng thứ tự thời gian của một giải.</p>
+      <p><b>Giai đoạn 1 — Trước khi thi đấu (Đăng ký):</b></p>
+      <ul class="chk">
+        <li>Duyệt các đơn vị tham gia.</li>
+        <li>Duyệt hồ sơ từng vận động viên (giấy tờ, tư cách).</li>
+      </ul>
+      <p><b>Giai đoạn 2 — Khi thi đấu (Vận hành):</b></p>
+      <ul class="chk">
+        <li>Chia bảng và tạo lịch đấu vòng tròn.</li>
+        <li>Dựng nhánh đấu loại trực tiếp.</li>
+        <li>Nhập kết quả từng trận và công bố.</li>
+      </ul>
+      <h3>Trình tự chuẩn nên theo</h3>
+      <div class="flow">
+        <span class="n">Duyệt VĐV</span><span class="ar">→</span>
+        <span class="n">Chia bảng</span><span class="ar">→</span>
+        <span class="n">Sinh lịch</span><span class="ar">→</span>
+        <span class="n">Nhập tỉ số</span><span class="ar">→</span>
+        <span class="n">Chuyển sang loại trực tiếp</span><span class="ar">→</span>
+        <span class="n">Nhập tỉ số tiếp</span>
+      </div>
+      <figure>
+        <div class="mock"><div class="app">
+          <div class="side">
+            <div class="logo"><b></b> Cổng vận hành</div>
+            <a>▦ Trang chính</a>
+            <div class="grp">Đăng ký</div>
+            <a>Đơn vị</a><a class="on">Vận động viên</a><a>Nội dung thi đấu</a>
+            <div class="grp">Vận hành thi đấu</div>
+            <a>Bảng đấu &amp; Xếp hạng</a><a>Nhánh loại trực tiếp</a><a>Kết quả &amp; Lịch</a><a>Quản lý trận đấu</a>
+          </div>
+          <div class="main">
+            <div class="sub">Môn đang chọn</div><div class="ttl">Pickleball</div>
+            <p class="muted" style="font-size:12px">Thanh menu bên trái chia 2 nhóm: <b>Đăng ký</b> (việc trước giải) và <b>Vận hành thi đấu</b> (việc khi giải diễn ra). Bấm vào từng mục để chuyển màn hình.</p>
+          </div>
+        </div></div>
+        <figcaption>Giao diện vận hành — menu bên trái là "bản đồ" mọi việc của bạn.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <h2><span class="n">2</span> Duyệt hồ sơ vận động viên</h2>
+      <p class="lead">Vào menu <b>Đăng ký → Vận động viên</b>. Đây là nơi bạn xem và quyết định từng hồ sơ.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Vận động viên</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">Vận động viên</div><div class="sub">Quản lý hồ sơ, tư cách thi đấu và nội dung đăng ký</div></div><span class="btn">＋ Thêm VĐV</span></div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+              <span class="badge b-green">Tất cả 34</span><span class="badge b-amber">Cần xử lý 6</span><span class="badge b-blue">Đã gửi 6</span><span class="badge b-green">Đã duyệt 18</span><span class="badge b-amber">Chờ xét riêng 2</span><span class="badge b-gray">Thiếu hồ sơ 18</span>
+            </div>
+            <table class="t"><thead><tr><th>Vận động viên</th><th>Giới tính</th><th>Đơn vị</th><th>Mức hoàn thiện</th><th>Tình trạng</th></tr></thead><tbody>
+              <tr><td><b>Nguyễn Đức Hùng</b></td><td>Nam</td><td>ĐH Bách Khoa</td><td><span class="progress"><i style="width:100%"></i></span> đủ</td><td><span class="badge b-blue">Đã gửi</span></td></tr>
+              <tr><td><b>Phạm Đức Long</b></td><td>Nam</td><td>ĐH Bách Khoa</td><td><span class="progress"><i style="width:100%"></i></span> đủ</td><td><span class="badge b-amber">Chờ xét riêng</span></td></tr>
+              <tr><td><b>Hoàng Đức Thịnh</b></td><td>Nam</td><td>ĐH Y</td><td><span class="progress"><i style="width:12%"></i></span> thiếu</td><td><span class="badge b-gray">Nháp</span></td></tr>
+            </tbody></table>
+          </div>
+        </div>
+        <figcaption>Danh sách hồ sơ. Các nút lọc ở trên giúp bạn tìm nhanh nhóm "Đã gửi" cần duyệt.</figcaption>
+      </figure>
+      <p><b>Ý nghĩa các tình trạng</b> (đọc một lần là nhớ):</p>
+      <ul>
+        <li><span class="badge b-gray">Nháp</span> — đơn vị đang điền dở, <b>chưa gửi</b> cho bạn. Chưa cần làm gì.</li>
+        <li><span class="badge b-blue">Đã gửi</span> — đơn vị đã nộp, <b>đang chờ bạn duyệt</b>. Đây là nhóm bạn xử lý.</li>
+        <li><span class="badge b-green">Đã duyệt</span> — bạn đã đồng ý, vận động viên đủ tư cách thi đấu.</li>
+        <li><span class="badge b-amber">Chờ xét riêng</span> — trường hợp đặc biệt (ví dụ bổ sung ngoài số lượng cho phép) cần bạn cân nhắc.</li>
+      </ul>
+      <h3>Cách duyệt một hồ sơ</h3>
+      <p>Bấm vào một vận động viên đang ở trạng thái "Đã gửi". Một bảng chi tiết mở ra bên phải:</p>
+      <figure>
+        <div class="mock"><div class="body" style="max-width:430px;margin:0 auto">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px"><div class="av" style="width:38px;height:38px">🪪</div><div><b>Nguyễn Đức Hùng</b><br><span class="muted" style="font-size:11px">ĐH Bách Khoa</span></div></div>
+          <span class="badge b-blue">Đã gửi</span> <span class="badge b-gray">Nam</span>
+          <div class="panelcard" style="margin-top:10px"><div class="h">Thông tin định danh</div><div class="c" style="font-size:12px">
+            <div style="display:flex;justify-content:space-between;padding:3px 0"><span class="muted">Ngày sinh</span><b>30/9/2002 (23 tuổi)</b></div>
+            <div style="display:flex;justify-content:space-between;padding:3px 0"><span class="muted">Căn cước</span><b>Xem ảnh</b></div>
+            <div style="display:flex;justify-content:space-between;padding:3px 0"><span class="muted">Email</span><b>hung.nd@...</b></div>
+          </div></div>
+          <div class="panelcard"><div class="h">Học vụ · Sức khoẻ · Giấy tờ</div><div class="c muted" style="font-size:11.5px">Mã sinh viên, ảnh thẻ, giấy khám sức khoẻ, các giấy tờ kèm theo…</div></div>
+          <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px">
+            <span class="btn o sm" style="color:var(--destructive)">✕ Từ chối</span>
+            <span class="btn o sm">↩ Yêu cầu bổ sung</span>
+            <span class="btn sm">✓ Đồng ý</span>
+          </div>
+        </div></div>
+        <figcaption>Bảng chi tiết hồ sơ. Ba nút quyết định nằm ở dưới cùng.</figcaption>
+      </figure>
+      <div class="step"><div class="b">1</div><div class="t"><b>Xem kỹ</b> các mục: định danh (căn cước, ngày sinh), học vụ (mã sinh viên, ảnh thẻ), sức khoẻ và giấy tờ kèm theo. Bấm "Xem ảnh" để phóng to giấy tờ.</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Nếu mọi thứ ổn → bấm <b>"Đồng ý"</b>. Hồ sơ chuyển sang "Đã duyệt".</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Nếu thiếu giấy tờ hoặc cần chỉnh → bấm <b>"Yêu cầu bổ sung"</b> (đơn vị sẽ sửa rồi gửi lại). Nếu sai hẳn không hợp lệ → <b>"Từ chối"</b> kèm lý do.</div></div>
+      <div class="callout tip"><b>Mẹo làm nhanh</b>Bấm nút lọc <b>"Đã gửi"</b> để chỉ hiện những hồ sơ đang chờ. Duyệt lần lượt từ trên xuống cho đỡ sót.</div>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <h2><span class="n">3</span> Chia bảng &amp; tạo lịch vòng tròn</h2>
+      <p class="lead">Vào <b>Vận hành thi đấu → Bảng đấu &amp; Xếp hạng</b>. Ở đây bạn chia vận động viên vào các bảng, rồi để hệ thống tự tạo lịch "ai gặp ai".</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Bảng đấu &amp; Xếp hạng</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">Bảng đấu &amp; Xếp hạng</div><div class="sub">2 bảng · 14 vận động viên · đã đủ kết quả — sẵn sàng vào loại trực tiếp</div></div><div><span class="btn o sm">⇄ Chuyển sang loại trực tiếp</span> <span class="btn sm">⬆ Đăng tải</span></div></div>
+            <div class="sub" style="margin-bottom:8px">Nội dung: <b>Đơn Nam</b> &nbsp; <span class="btn o sm">＋ Thêm bảng</span> <span class="btn o sm">⇆ Tạo lịch vòng tròn cho mọi bảng</span></div>
+            <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:12px">
+              <div class="panelcard"><div class="h"><span>🏆 Bảng A <span class="badge b-gray">4 người</span></span><span class="btn o sm">Tạo lịch</span></div><div class="c">
+                <div class="rowitem" style="padding:5px 0">Nguyễn Công Phú</div>
+                <div class="rowitem" style="padding:5px 0">Cao Minh Đức</div>
+                <table class="t" style="margin-top:8px"><thead><tr><th>#</th><th>Vận động viên</th><th>Thắng</th><th>Thua</th></tr></thead><tbody>
+                  <tr><td>1</td><td>Nguyễn Công Phú</td><td>3</td><td>0</td></tr>
+                  <tr><td>2</td><td>Trần Quốc Việt</td><td>2</td><td>1</td></tr>
+                </tbody></table>
+              </div></div>
+              <div class="panelcard"><div class="h">Chưa xếp bảng <span class="badge b-gray">6</span></div><div class="c">
+                <div class="rowitem" style="padding:5px 0;justify-content:space-between">Lê Minh Cường <span class="badge b-gray">Chọn bảng ⌄</span></div>
+                <div class="rowitem" style="padding:5px 0;justify-content:space-between">Nguyễn Văn An <span class="badge b-gray">Chọn bảng ⌄</span></div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Bên trái là các bảng + bảng xếp hạng tự tính. Bên phải là những người chưa được xếp vào bảng nào.</figcaption>
+      </figure>
+      <div class="step"><div class="b">1</div><div class="t">Đầu màn hình, chọn đúng <b>Nội dung</b> muốn làm (ví dụ "Đơn Nam"). Mỗi nội dung làm riêng.</div></div>
+      <div class="step"><div class="b">2</div><div class="t">Bấm <b>"＋ Thêm bảng"</b> để tạo Bảng A, Bảng B… Sau đó nhìn cột <b>"Chưa xếp bảng"</b> bên phải, bấm "Chọn bảng" để đưa từng người vào bảng phù hợp.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Xếp xong, bấm <b>"Tạo lịch vòng tròn"</b> (cho từng bảng, hoặc "cho mọi bảng"). Hệ thống tự ghép mọi cặp đấu trong bảng.</div></div>
+      <div class="step"><div class="b">4</div><div class="t">Khi các trận có kết quả, <b>bảng xếp hạng tự cập nhật</b> (thắng/thua). Đủ kết quả rồi thì bấm <b>"Chuyển sang loại trực tiếp"</b> để qua vòng sau.</div></div>
+      <div class="callout why"><b>Vì sao có cột "Chưa xếp bảng"?</b>Đó là những vận động viên đã đủ tư cách nhưng bạn chưa quyết định cho vào bảng nào. Cứ kéo dần họ vào các bảng cho cân sức.</div>
+      <div class="callout warn"><b>Đừng quên Đăng tải</b>Chia bảng / sửa lịch xong, bấm <b>"Đăng tải"</b>. Nếu không, các đơn vị nhìn vào trang công khai sẽ chưa thấy bảng đấu.</div>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <h2><span class="n">4</span> Dựng nhánh đấu loại trực tiếp</h2>
+      <p class="lead">Vào <b>Nhánh loại trực tiếp</b>. Đây là sơ đồ "thua là về": chọn số người, rồi đưa từng người vào vị trí.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Nhánh loại trực tiếp</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">Nhánh loại trực tiếp</div><div class="sub">Chọn số người, kéo vận động viên vào từng ô</div></div><span class="btn sm">⬆ Đăng tải</span></div>
+            <div class="sub" style="margin-bottom:10px">Số người tham dự: chọn nhanh <span class="badge b-gray">4</span> <span class="badge b-green">8</span> <span class="badge b-gray">16</span> <span class="badge b-gray">32</span> · đã xếp đủ 8/8 — vòng đầu là Tứ kết</div>
+            <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:12px">
+              <div class="bracket">
+                <div class="col"><h5>Tứ kết</h5>
+                  <div class="slot"><span class="seed">Hạt 1</span>Nguyễn Công Phú</div>
+                  <div class="slot"><span class="seed">Hạt 4</span>Phạm Minh Hải</div>
+                  <div class="slot"><span class="seed">Hạt 2</span>Đỗ Hữu Phúc</div>
+                  <div class="slot"><span class="seed">Hạt 3</span>Cao Minh Đức</div>
+                </div>
+                <div class="col"><h5>Bán kết</h5>
+                  <div class="slot muted">Người thắng cặp 1</div>
+                  <div class="slot muted">Người thắng cặp 2</div>
+                </div>
+                <div class="col"><h5>Chung kết</h5>
+                  <div class="slot muted">Chờ kết quả</div>
+                </div>
+              </div>
+              <div class="panelcard"><div class="h">Người chờ xếp <span class="badge b-gray">6</span></div><div class="c">
+                <div class="rowitem" style="padding:5px 0">⠿ Lê Minh Cường</div>
+                <div class="rowitem" style="padding:5px 0">⠿ Nguyễn Văn An</div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Sơ đồ nhánh: Tứ kết → Bán kết → Chung kết. Các vòng sau tự điền "người thắng" khi có kết quả.</figcaption>
+      </figure>
+      <div class="step"><div class="b">1</div><div class="t">Chọn <b>số người tham dự</b> bằng các nút nhanh (4 / 8 / 16 / 32). Ví dụ giải có 8 người vào vòng loại trực tiếp thì chọn 8.</div></div>
+      <div class="step"><div class="b">2</div><div class="t"><b>Kéo</b> tên từ danh sách "Người chờ xếp" (bên phải) <b>thả</b> vào các ô trống ở vòng đầu (Tứ kết). Ô có nhãn "Hạt 1, Hạt 2…" cho biết thứ hạng để xếp cho cân.</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Các vòng sau (Bán kết, Chung kết) sẽ <b>tự điền người thắng</b> khi bạn nhập kết quả. Xong xuôi nhớ <b>Đăng tải</b>.</div></div>
+      <div class="callout tip"><b>Kéo-thả là gì?</b>Bấm giữ chuột trái lên tên người, di chuột tới ô muốn đặt, rồi thả tay ra. Trên điện thoại thì chạm giữ rồi kéo.</div>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+      <h2><span class="n">5</span> Nhập kết quả &amp; sắp lịch</h2>
+      <p class="lead">Vào <b>Kết quả &amp; Lịch</b>. Đây là nơi bạn gõ tỉ số từng trận, và xếp ngày–giờ–sân.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Kết quả &amp; Lịch</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">Kết quả &amp; Lịch</div><div class="sub">19 trận · 12 trận đã có kết quả</div></div><span class="btn sm">⬆ Đăng tải</span></div>
+            <div class="sub" style="margin-bottom:8px">Sân: <span class="badge b-gray">Chọn sân ⌄</span> · Giờ bắt đầu · Mỗi trận ~45 phút · <span class="btn o sm">⚡ Tự sắp lịch theo thứ tự</span></div>
+            <table class="t"><thead><tr><th>Vòng</th><th>Bên A</th><th>Bên B</th><th>Ngày</th><th>Tỉ số</th><th>Tình trạng</th></tr></thead><tbody>
+              <tr><td><span class="badge b-gray">Bảng A</span></td><td>Nguyễn Công Phú</td><td>Cao Minh Đức</td><td class="muted">chọn ngày</td><td><b>1 – 0</b></td><td><span class="badge b-green">Xong</span></td></tr>
+              <tr><td><span class="badge b-gray">Bảng A</span></td><td>Cao Minh Đức</td><td>Lê Minh Tâm</td><td class="muted">chọn ngày</td><td><b>2 – 1</b></td><td><span class="badge b-green">Xong</span></td></tr>
+              <tr><td><span class="badge b-gray">Bảng B</span></td><td>Đỗ Hữu Phúc</td><td>Trần Văn Nam</td><td class="muted">chọn ngày</td><td class="muted">— : —</td><td><span class="badge b-amber">Chưa đấu</span></td></tr>
+            </tbody></table>
+          </div>
+        </div>
+        <figcaption>Bảng kết quả: gõ tỉ số, chọn ngày/giờ/sân cho từng trận.</figcaption>
+      </figure>
+      <div class="step"><div class="b">1</div><div class="t">Dùng các <b>bộ lọc</b> (theo vòng / bảng / sân / tình trạng) để tìm nhanh trận cần nhập.</div></div>
+      <div class="step"><div class="b">2</div><div class="t"><b>Gõ tỉ số</b> vào ô tương ứng (có thể nhập điểm từng ván). Chọn <b>ngày–giờ–sân</b>. Nếu lười sắp tay, bấm <b>"Tự sắp lịch theo thứ tự"</b> để hệ thống rải lịch giúp (cần chọn sân trước).</div></div>
+      <div class="step"><div class="b">3</div><div class="t">Trận có đủ tỉ số sẽ chuyển thành <b>"Xong"</b> và tự cập nhật bảng xếp hạng / nhánh đấu. Cuối cùng bấm <b>"Đăng tải"</b>.</div></div>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <h2><span class="n">6</span> Quản lý trận đấu (xem nhanh dạng thẻ)</h2>
+      <p class="lead">Vào <b>Quản lý trận đấu</b> nếu bạn thích nhìn mọi trận dưới dạng "thẻ", nhóm theo bảng — tiện theo dõi tổng thể và thêm trận phát sinh.</p>
+      <figure>
+        <div class="mock">
+          <div class="bar"><i></i><i></i><i></i><span class="url">Quản lý trận đấu</span></div>
+          <div class="body">
+            <div class="toolbar"><div><div class="ttl">Quản lý trận đấu</div><div class="sub">19 trận · 12 đã xong</div></div><div><span class="btn o sm">＋ Thêm trận</span> <span class="btn sm">⬆ Đăng tải</span></div></div>
+            <div class="sub" style="margin-bottom:8px">BẢNG A</div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+              <div class="matchcard"><div class="mh"><span>Trận 1</span><span class="badge b-green">Xong</span></div><div class="pl win"><span>Nguyễn Công Phú</span><span>1</span></div><div class="pl"><span>Cao Minh Đức</span><span>0</span></div></div>
+              <div class="matchcard"><div class="mh"><span>Trận 2</span><span class="badge b-green">Xong</span></div><div class="pl win"><span>Nguyễn Công Phú</span><span>1</span></div><div class="pl"><span>Lê Minh Tâm</span><span>0</span></div></div>
+              <div class="matchcard"><div class="mh"><span>Trận 3</span><span class="badge b-amber">Chưa đấu</span></div><div class="pl"><span>Cao Minh Đức</span><span>–</span></div><div class="pl"><span>Trần Quốc Việt</span><span>–</span></div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Mỗi trận là một thẻ; người thắng được tô màu xanh cho dễ nhìn.</figcaption>
+      </figure>
+      <p>Màn hình này hợp để: theo dõi nhanh trận nào xong/chưa, mở một thẻ để sửa, hoặc bấm <b>"＋ Thêm trận"</b> khi cần xếp thêm trận bù/giao hữu.</p>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+      <h2><span class="n">7</span> Câu hỏi thường gặp</h2>
+      <div class="faq">
+        <p class="q">Tôi nhập kết quả rồi mà người ngoài không thấy?</p>
+        <p class="a">Gần như chắc chắn là bạn chưa bấm <b>"Đăng tải"</b>. Nhìn lên đầu trang, nếu có chữ "Có thay đổi chưa đăng tải" thì bấm nút "Đăng tải" màu xanh.</p>
+
+        <p class="q">Vì sao có vận động viên không cho tôi xếp vào bảng?</p>
+        <p class="a">Chỉ những vận động viên <b>"Đã duyệt"</b> mới đủ tư cách vào bảng/nhánh. Hãy duyệt hồ sơ của họ trước (mục số 2).</p>
+
+        <p class="q">Tôi lỡ xếp sai bảng / sai nhánh, sửa được không?</p>
+        <p class="a">Được. Bạn có thể chuyển người sang bảng khác, hoặc kéo-thả lại trong nhánh đấu, rồi đăng tải lại.</p>
+
+        <p class="q">Một giải có nhiều nội dung (Đơn nam, Đôi nữ…), làm sao không bị lẫn?</p>
+        <p class="a">Mỗi màn hình đều có ô chọn <b>"Nội dung"</b> ở trên cùng. Luôn kiểm tra đang chọn đúng nội dung trước khi thao tác.</p>
+
+        <p class="q">"Tự sắp lịch theo thứ tự" bấm không được?</p>
+        <p class="a">Bạn cần <b>chọn sân</b> trước thì nút này mới bật. Chọn sân ở ô "Sân" phía trên rồi thử lại.</p>
+
+        <p class="q">Tôi nên làm theo thứ tự nào cho khỏi rối?</p>
+        <p class="a">Theo đúng sơ đồ ở mục 1: Duyệt vận động viên → Chia bảng → Tạo lịch vòng tròn → Nhập tỉ số → Chuyển sang loại trực tiếp → Nhập tỉ số tiếp. Cứ đi tuần tự là không sai.</p>
+      </div>
+    </section>
+  </main>
+  </div>
+  <div class="footer">TournamentOS · Cẩm nang Ban tổ chức — Vận hành giải đấu · Tài liệu nội bộ</div>
+</body>
+</html>
